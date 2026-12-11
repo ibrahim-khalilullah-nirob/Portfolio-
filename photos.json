@@ -1,26 +1,54 @@
-[
-  {
-    "src": "images/sample-1.jpg",
-    "title": "Convocation Portraits",
-    "shootType": "Convocation",
-    "date": "2026-12-11",
-    "location": "SEU Campus, Dhaka",
-    "description": "Graduate portraits and candid moments from the convocation ceremony."
+{
+  "brand": {
+    "name": "The Silent Shutter",
+    "shortName": "TSS",
+    "handle": "@tss.nirav",
+    "instagram": "https://instagram.com/tss.nirav",
+    "facebook": "https://facebook.com/tss.nirav"
   },
-  {
-    "src": "images/sample-2.jpg",
-    "title": "Evening Light Study",
-    "shootType": "Portrait",
-    "date": "2026-09-02",
-    "location": "Dhanmondi Lake, Dhaka",
-    "description": "Natural-light portrait session during golden hour."
-  },
-  {
-    "src": "images/sample-3.jpg",
-    "title": "Campus Life",
-    "shootType": "Event",
-    "date": "2026-07-20",
-    "location": "SEU Campus, Dhaka",
-    "description": "Documentary-style coverage of a department event."
-  }
-]
+  "categories": [
+    {
+      "key": "convocation",
+      "label": "Convocation",
+      "clients": [
+        {
+          "name": "Sample Client A",
+          "date": "2026-12-11",
+          "cover": "images/convocation-clientA-cover.jpg",
+          "photos": [
+            { "src": "images/convocation-clientA-1.jpg", "caption": "Graduation portrait" },
+            { "src": "images/convocation-clientA-2.jpg", "caption": "Candid moment with family" }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "portrait",
+      "label": "Portrait",
+      "clients": [
+        {
+          "name": "Sample Client B",
+          "date": "2026-09-02",
+          "cover": "images/portrait-clientB-cover.jpg",
+          "photos": [
+            { "src": "images/portrait-clientB-1.jpg", "caption": "Golden hour portrait, Dhanmondi Lake" }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tournament",
+      "label": "Tournament",
+      "photos": [
+        { "src": "images/tournament-1.jpg", "title": "Final Match", "date": "2026-10-05", "location": "SEU Ground" }
+      ]
+    },
+    {
+      "key": "wild-shoot",
+      "label": "Wild Shoot",
+      "photos": [
+        { "src": "images/wild-1.jpg", "title": "Street Scene", "date": "2026-08-15", "location": "Old Dhaka" }
+      ]
+    }
+  ]
+}
