@@ -1,0 +1,26 @@
+[
+  {
+    "src": "images/sample-1.jpg",
+    "title": "Convocation Portraits",
+    "shootType": "Convocation",
+    "date": "2026-12-11",
+    "location": "SEU Campus, Dhaka",
+    "description": "Graduate portraits and candid moments from the convocation ceremony."
+  },
+  {
+    "src": "images/sample-2.jpg",
+    "title": "Evening Light Study",
+    "shootType": "Portrait",
+    "date": "2026-09-02",
+    "location": "Dhanmondi Lake, Dhaka",
+    "description": "Natural-light portrait session during golden hour."
+  },
+  {
+    "src": "images/sample-3.jpg",
+    "title": "Campus Life",
+    "shootType": "Event",
+    "date": "2026-07-20",
+    "location": "SEU Campus, Dhaka",
+    "description": "Documentary-style coverage of a department event."
+  }
+]

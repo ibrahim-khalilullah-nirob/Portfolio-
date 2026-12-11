@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nirob — Photography</title>
+<meta name="description" content="Photography portfolio of Nirob — portraits, convocation shoots and campus events.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <span class="mark">N.</span>
+  <nav>
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <svg class="aperture" viewBox="0 0 200 200" aria-hidden="true">
+    <circle cx="100" cy="100" r="94" fill="none" stroke="currentColor" stroke-width="1"/>
+    <g id="blades"></g>
+  </svg>
+  <div class="hero-text">
+    <p class="eyebrow-free">Photography &amp; Computer Science</p>
+    <h1>Nirob<br>frames what others scroll past.</h1>
+    <p class="lede">Second-year CSE student at Southeast University who shoots portraits, convocations and campus life on the side — and builds the tools to show it.</p>
+  </div>
+</section>
+
+<section id="work" class="work">
+  <div class="section-head">
+    <h2>Selected work</h2>
+    <div class="filters" id="filters"></div>
+  </div>
+  <div class="grid" id="gallery"></div>
+</section>
+
+<section id="about" class="about">
+  <h2>About</h2>
+  <p>I pick up a camera the same way I pick up a problem set — looking for the one detail that makes the whole thing make sense. Most of my work so far has been convocation days, portrait sessions for friends and classmates, and documenting small campus events that would otherwise go unrecorded.</p>
+  <p>This page exists so the next client doesn't have to take my word for it.</p>
+</section>
+
+<section id="skills" class="skills">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div>
+      <h3>Behind the camera</h3>
+      <ul>
+        <li>Portrait &amp; event photography</li>
+        <li>Natural-light shooting</li>
+        <li>Basic color grading &amp; retouching</li>
+        <li>Fast turnaround for client deliverables</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Behind the screen</h3>
+      <ul>
+        <li>CSE, Southeast University</li>
+        <li>Git &amp; GitHub</li>
+        <li>HTML / CSS fundamentals</li>
+        <li>Building and maintaining this site</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Get in touch</h2>
+  <p>Available for portrait sessions, convocation coverage and campus events.</p>
+  <a class="contact-link" href="mailto:your-email@example.com">your-email@example.com</a>
+</section>
+
+<footer>
+  <span>&copy; <span id="year"></span> Nirob</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
