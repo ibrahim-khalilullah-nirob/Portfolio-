@@ -1,4 +1,4 @@
-# The Silent Shutter (@tss.nirav) — Photography Portfolio
+# The Silent Shutter (@tss.nirob) — Photography Portfolio
 
 ## Launch it on GitHub Pages
 1. Upload all these files (`index.html`, `style.css`, `app.js`, `photos.json`, `images/` folder) to your repo.
@@ -47,7 +47,7 @@ At the very top of `photos.json`, edit the `"brand"` block:
 "brand": {
   "name": "The Silent Shutter",
   "shortName": "TSS",
-  "handle": "@tss.nirav",
+  "handle": "@tss.nirob",
   "instagram": "https://instagram.com/tss.nirav",
   "facebook": "https://facebook.com/tss.nirav"
 }
