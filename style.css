@@ -49,14 +49,15 @@ a{color:inherit;}
   padding:12vh 6vw 10vh;
   max-width:780px;
 }
-.hero .aperture{
+.hero .hero-logo{
   position:absolute;
   right:6vw;
   top:8vh;
   width:220px;
   height:220px;
-  color:var(--accent);
-  opacity:.35;
+  object-fit:contain;
+  filter:brightness(0) saturate(100%) invert(68%) sepia(35%) saturate(650%) hue-rotate(3deg) brightness(90%) contrast(88%);
+  opacity:.7;
 }
 .eyebrow-free{
   color:var(--accent);
@@ -178,5 +179,5 @@ footer{
 }
 
 @media (max-width:640px){
-  .hero .aperture{display:none;}
+  .hero .hero-logo{display:none;}
 }
