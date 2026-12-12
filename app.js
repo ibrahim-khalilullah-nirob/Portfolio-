@@ -1,24 +1,5 @@
 document.getElementById('year').textContent = new Date().getFullYear();
 
-// Draw a simple aperture-blade motif in the hero
-(function drawBlades(){
-  const g = document.getElementById('blades');
-  const n = 7, cx = 100, cy = 100, r1 = 30, r2 = 88;
-  for (let i = 0; i < n; i++){
-    const a = (i / n) * 2 * Math.PI;
-    const a2 = ((i + 1) / n) * 2 * Math.PI;
-    const x1 = cx + r1 * Math.cos(a), y1 = cy + r1 * Math.sin(a);
-    const x2 = cx + r2 * Math.cos(a), y2 = cy + r2 * Math.sin(a);
-    const x3 = cx + r2 * Math.cos(a2), y3 = cy + r2 * Math.sin(a2);
-    const path = document.createElementNS('http://www.w3.org/2000/svg','path');
-    path.setAttribute('d', `M${x1},${y1} L${x2},${y2} L${x3},${y3} Z`);
-    path.setAttribute('fill','none');
-    path.setAttribute('stroke','currentColor');
-    path.setAttribute('stroke-width','0.6');
-    g.appendChild(path);
-  }
-})();
-
 const gallery = document.getElementById('gallery');
 const filters = document.getElementById('filters');
 const breadcrumb = document.getElementById('breadcrumb');
